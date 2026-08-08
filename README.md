@@ -6,4 +6,4 @@ The idea of this project stemmed from my knack for astronomy. I specifically wan
 
 ## Update notes:
 
-08/08/2026: Created repository with files, attached cpp project here
+08/08/2026: Created repository with files, attached c++ project under master. Main will be used for patch notes.
