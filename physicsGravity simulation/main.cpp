@@ -7,7 +7,7 @@ int main() {
     const int screenWidth = 800;
     const int screenHeight = 450;
     InitWindow(screenWidth, screenHeight, "Gravity simulation!");
-    // Allow time for the window to render before starting simulation
+    // Allow time for the window to render before starting simulation 
     WaitTime(5.0);
 
 
