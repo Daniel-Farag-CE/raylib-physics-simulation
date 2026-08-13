@@ -10,8 +10,8 @@ int main() {
     // Allow time for the window to render before starting simulation 
     WaitTime(5.0);
 
-
-    Vector2 ballPosition = { (float)screenWidth / 2, (float)screenHeight / 2 };
+    Vector2 sunPosition = { (float)screenWidth / 3, (float)screenWidth / 3 };
+    Vector2 examplePlanetPosition = { (float)screenWidth / 2, (float)screenHeight / 2 };
 
     SetTargetFPS(60);
     // acceleration is 9.8 pixels/s^2 to simulate real gracity
@@ -30,13 +30,14 @@ int main() {
 
         if (velocity < 200.0f) {
             velocity += acceleration * deltaTime; 
-            ballPosition.y += velocity * deltaTime;
+            examplePlanetPosition.y += velocity * deltaTime;
         }
 
         BeginDrawing();
         ClearBackground(RAYWHITE);
         DrawText("Physics gravity simulation!", 190, 0, 20, LIGHTGRAY);
-        DrawCircleV(ballPosition, 50, MAROON);
+        DrawCircleV(examplePlanetPosition, 50, MAROON);
+        DrawCircleV(sunPosition, 50, RED);
         EndDrawing();
 
 
